@@ -1,0 +1,14 @@
+BV SUNO STUDIO v1.2 — ENCYCLOPAEDIA UPDATE
+For the existing v1.1 GitHub Pages app (britishvisionofficial/bv-suno-studio).
+
+1. Open https://github.com/britishvisionofficial/bv-suno-studio in your signed-in browser.
+2. Upload encyclopaedia.js and sw.js to the repository root, replacing sw.js. Commit changes.
+3. Open index.html, choose Edit (pencil), and go to the very bottom. Replace the final line:
+   </script></body></html>
+   with:
+   </script><script src="./encyclopaedia.js"></script></body></html>
+4. Commit changes. When GitHub Pages finishes deploying, reopen https://britishvisionofficial.github.io/bv-suno-studio/ online. Close and reopen the installed app if necessary. The header should read v1.2 and show 3,000 definitions.
+
+Existing localStorage key and prompt-building code are unchanged. Export a backup before upgrading as a precaution. The update matches all 2,900 original descriptor names and adds individual descriptions for all 100 v1.1 extras. Listening references are taken from the supplied genre sections only; YouTube searches require internet access. No music is embedded. No artist names are added to prompts.
+
+Rollback: remove the added script tag from index.html, restore the previous sw.js or change its cache name, and commit. The original app logic is otherwise untouched.
